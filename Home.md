@@ -15,3 +15,6 @@ To begin with VLU, you'll want to choose a saving method. Saving occurs when you
 
 2. Total Saving
 "Total Saving" saves all the lights in the world, regardless of where they come from. This lets you add lights through Veil's built in editor, but any lights from other mods that are present at the time of exiting the world will be saved.
+
+## Adding Lights
+
