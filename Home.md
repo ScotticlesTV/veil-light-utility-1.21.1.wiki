@@ -20,3 +20,6 @@ You can choose a Save Method in VLU's in game config menu.
 
 ## Adding Lights
 
+If you've chosen Total Saving, simply open the Veil Editor by clicking "F6" (rebindable in Keybinds), clicking into the Renderer tab, and clicking Light Editor. There you'll be able to select the category of light you want and click "Add Light"
+
+If you've chosen Compatible Saving, hold "Left Alt" to open up the Quick HUD (You must hold the key to keep the menu open) and click either "Area", "Point", or "Directional" under the "Add Lights" label.
