@@ -31,3 +31,5 @@ If you've chosen Total Saving, simply click the "X" on the right of the label fo
 If you've chosen Compatible Saving, open the Quick HUD and click any of the options under the "Remove Lights" label. The numbers "3", "5", "10", and "15" correspond to ranges you can remove lights in. "Directional Lights" removes all directional lights (they don't have a position, so removing within a range doesn't work with them) and "All Lights" remove all lights within the world.
 
 ## Editing Lights
+
+Both save methods require you to use the built in Veil editor. You can choose the kind of lights you want to show in the list with the "veil:area", "veil:directional", and "veil:point" buttons. You can click on the randomly generated name of each light which will open a dropdown menu of all the light's editable attributes. All the values will save when you leave the world regardless of which saving method you've chosen.
