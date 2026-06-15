@@ -11,7 +11,7 @@ The rest of this wiki will be a tutorial on how to use VLU.
 To begin with VLU, you'll want to choose a saving method. Saving occurs when you leave the world, but there are two different ways the lights can be saved:
 
 1. Compatible Saving
-"Compatible Saving" is VLU's default save method. It saves *only* the lights added through the Quick HUD to ensure that any other lights made by other mods that use Veil don't get saved to the world. Any lights added through Veil's built in editor will not be saved (though you can still edit lights through Veil's editor).
+"Compatible Saving" is VLU's default save method. It saves *only* the lights added through the Quick HUD to ensure that any other lights made by other mods that use Veil don't get saved to the world. Any lights added through Veil's built in editor will not be saved (though you can still edit lights through Veil's editor). You must also use the Quick Hud to remove lights.
 
 2. Total Saving
 "Total Saving" saves all the lights in the world, regardless of where they come from. This lets you add lights through Veil's built in editor, but any lights from other mods that are present at the time of exiting the world will be saved.
@@ -26,7 +26,7 @@ If you've chosen Compatible Saving, hold "Left Alt" to open up the Quick HUD (Yo
 
 ## Removing Lights
 
-If you've chosen Total Saving, simply click the "X" on the right of the label for the light you want to remove.
+If you've chosen Total Saving, simply click the "X" on the right of the label for the light you want to remove. You can also click the "Remove Lights" button to remove all lights in the selected category just below, or click "Remove All Lights" to remove all lights in the world.
 
 If you've chosen Compatible Saving, open the Quick HUD and click any of the options under the "Remove Lights" label. The numbers "3", "5", "10", and "15" correspond to ranges you can remove lights in. "Directional Lights" removes all directional lights (they don't have a position, so removing within a range doesn't work with them) and "All Lights" remove all lights within the world.
 
