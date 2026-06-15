@@ -1,0 +1,14 @@
+Last Updated: 6/14/2026
+
+# Overview
+Veil Light Utility allows the saving and loading of lights from the Veil library by Foundry as well as a basic "Quick HUD" for adding and removing lights.
+
+# Getting Started
+
+To begin with VLU, you'll want to choose a saving method. Saving occurs when you leave the world, but there are two different ways the lights can be saved:
+
+1. Compatible Saving
+"Compatible Saving" is VLU's default save method. It saves *only* the lights added through the Quick HUD to ensure that any other lights made by other mods that use Veil don't get saved to the world. Any lights added through Veil's built in editor will not be saved (though you can still edit lights through Veil's editor).
+
+2. Total Saving
+"Total Saving" saves all the lights in the world, regardless of where they come from. This lets you add lights through Veil's built in editor, but any lights from other mods that are present at the time of exiting the world will be saved.
