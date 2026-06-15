@@ -1,4 +1,4 @@
-![alt](url)Last Updated: 6/14/2026
+Last Updated: 6/14/2026
 
 # Overview
 Veil Light Utility allows the saving and loading of lights from the Veil library by Foundry as well as a basic "Quick HUD" for adding and removing lights.
