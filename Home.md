@@ -1,4 +1,4 @@
-Last Updated: 6/14/2026
+![alt](url)Last Updated: 6/14/2026
 
 # Overview
 Veil Light Utility allows the saving and loading of lights from the Veil library by Foundry as well as a basic "Quick HUD" for adding and removing lights.
@@ -22,7 +22,9 @@ You can choose a Save Method in VLU's in game config menu.
 
 The Quick HUD is a new menu integral to the Compatible Saving mode, but also useful to the Total Saving method for taking quick actions to manage nearby lights. The Quick HUD is bound to the "Left Alt" key by default (rebindable in Key Binds) and opens only whilst the key is held since it is meant for quick actions.
 
+<div align="center">
 <img width="582" height="920" alt="quick_hud_overlay" src="https://github.com/user-attachments/assets/2eaeab24-5c64-49eb-9e40-83285effc0c3" />
+</div>
 
 ## Adding Lights
 
