@@ -22,6 +22,8 @@ You can choose a Save Method in VLU's in game config menu.
 
 The Quick HUD is a new menu integral to the Compatible Saving mode, but also useful to the Total Saving method for taking quick actions to manage nearby lights. The Quick HUD is bound to the "Left Alt" key by default (rebindable in Key Binds) and opens only whilst the key is held since it is meant for quick actions.
 
+<img width="582" height="920" alt="quick_hud_overlay" src="https://github.com/user-attachments/assets/2eaeab24-5c64-49eb-9e40-83285effc0c3" />
+
 ## Adding Lights
 
 If you've chosen Total Saving, simply open the Veil Editor by clicking "F6" (rebindable in Key Binds), clicking into the Renderer tab, and clicking Light Editor. There you'll be able to select the category of light you want and click "Add Light"
