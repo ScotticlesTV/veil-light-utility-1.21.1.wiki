@@ -26,4 +26,8 @@ If you've chosen Compatible Saving, hold "Left Alt" to open up the Quick HUD (Yo
 
 ## Removing Lights
 
+If you've chosen Total Saving, simply click the "X" on the right of the label for the light you want to remove.
+
+If you've chosen Compatible Saving, open the Quick HUD and click any of the options under the "Remove Lights" label. The numbers "3", "5", "10", and "15" correspond to ranges you can remove lights in. "Directional Lights" removes all directional lights (they don't have a position, so removing within a range doesn't work with them) and "All Lights" remove all lights within the world.
+
 ## Editing Lights
