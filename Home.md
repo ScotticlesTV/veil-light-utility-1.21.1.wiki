@@ -41,3 +41,7 @@ If you've chosen Compatible Saving, open the Quick HUD and click any of the opti
 ## Editing Lights
 
 Both save methods require you to use the built in Veil editor. You can choose the kind of lights you want to show in the list with the "veil:area", "veil:directional", and "veil:point" buttons. You can click on the randomly generated name of each light which will open a dropdown menu of all the light's editable attributes. All the values will save when you leave the world regardless of which saving method you've chosen.
+
+# Support
+
+That's it for the wiki! If you have any issues with the mod, feel free to report them on this Repo or send a message in the Discord. Also feel free to leave your suggestions in either place!
